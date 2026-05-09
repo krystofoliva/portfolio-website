@@ -21,7 +21,7 @@ export function Hero() {
         <IconLink href={profile.links.github} label="GitHub" icon={GithubIcon} />
         <IconLink href={profile.links.linkedin} label="LinkedIn" icon={LinkedinIcon} />
         <IconLink href={`mailto:${profile.links.email}`} label="Email" icon={Mail} external={false} />
-        <IconLink href={profile.links.cv} label="Download CV" icon={Download} external={false} />
+        <IconLink href={profile.links.cv} label="Download CV" icon={Download} external={false} download />
       </div>
     </section>
   );

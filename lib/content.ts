@@ -14,7 +14,6 @@ export type Profile = {
 export type Experience = {
   company: string;
   role: string;
-  location: string;
   start: string; // human-readable, e.g. "Jan 2026"
   end: string;   // human-readable, e.g. "present" or "Dec 2025"
   bullets: string[];
@@ -50,7 +49,6 @@ export const experience: Experience[] = [
   {
     company: "The Block",
     role: "Full-Stack Software Engineer",
-    location: "Remote",
     start: "Jan 2026",
     end: "present",
     bullets: [
@@ -62,7 +60,6 @@ export const experience: Experience[] = [
   {
     company: "Access Protocol",
     role: "Full-Stack Software Engineer",
-    location: "Remote",
     start: "Mar 2025",
     end: "Dec 2025",
     bullets: [
@@ -74,7 +71,6 @@ export const experience: Experience[] = [
   {
     company: "Beach Camps Dubai",
     role: "Founder",
-    location: "Dubai",
     start: "Oct 2024",
     end: "Feb 2025",
     bullets: [

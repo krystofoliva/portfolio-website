@@ -13,7 +13,7 @@ export function Header() {
         <a
           href="#top"
           aria-label="Back to top"
-          className="font-mono text-sm font-medium text-[color:var(--color-foreground)] transition-colors hover:text-[color:var(--color-accent)]"
+          className="rounded-sm font-mono text-sm font-medium text-[color:var(--color-foreground)] transition-colors hover:text-[color:var(--color-accent)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--color-accent)]"
         >
           KO
         </a>
