@@ -23,7 +23,7 @@
 
 @layer base {
   html {
-    color-scheme: light dark;
+    color-scheme: dark light;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
   }
@@ -38,6 +38,6 @@
 
   ::selection {
     background-color: var(--color-accent);
-    color: var(--color-background);
+    color: var(--color-foreground);
   }
 }
