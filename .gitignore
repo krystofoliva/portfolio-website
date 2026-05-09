@@ -46,3 +46,6 @@ next-env.d.ts
 # Agent harness artifacts
 AGENTS.md
 CLAUDE.md
+
+# Lighthouse
+.lighthouse*
