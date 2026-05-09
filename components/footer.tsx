@@ -1,4 +1,5 @@
-import { Globe, Code2, Mail } from "lucide-react";
+import { Mail } from "lucide-react";
+import { GithubIcon, LinkedinIcon } from "@/components/brand-icons";
 import { IconLink } from "@/components/icon-link";
 import { profile } from "@/lib/content";
 
@@ -8,8 +9,8 @@ export function Footer() {
       <div className="flex flex-wrap items-center justify-between gap-y-3 text-sm text-[color:var(--color-muted)]">
         <p>© {new Date().getFullYear()} Krystof Oliva</p>
         <div className="flex flex-wrap gap-x-5 gap-y-2">
-          <IconLink href={profile.links.github} label="GitHub" icon={Code2} />
-          <IconLink href={profile.links.linkedin} label="LinkedIn" icon={Globe} />
+          <IconLink href={profile.links.github} label="GitHub" icon={GithubIcon} />
+          <IconLink href={profile.links.linkedin} label="LinkedIn" icon={LinkedinIcon} />
           <IconLink href={`mailto:${profile.links.email}`} label="Email" icon={Mail} external={false} />
         </div>
       </div>

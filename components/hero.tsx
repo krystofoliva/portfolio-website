@@ -1,4 +1,5 @@
-import { Download, Code2, Globe, Mail } from "lucide-react";
+import { Download, Mail } from "lucide-react";
+import { GithubIcon, LinkedinIcon } from "@/components/brand-icons";
 import { IconLink } from "@/components/icon-link";
 import { profile } from "@/lib/content";
 
@@ -17,8 +18,8 @@ export function Hero() {
       </p>
       <p className="mt-6 max-w-prose text-[color:var(--color-foreground)]">{profile.summary}</p>
       <div className="mt-6 flex flex-wrap gap-x-5 gap-y-3">
-        <IconLink href={profile.links.github} label="GitHub" icon={Code2} />
-        <IconLink href={profile.links.linkedin} label="LinkedIn" icon={Globe} />
+        <IconLink href={profile.links.github} label="GitHub" icon={GithubIcon} />
+        <IconLink href={profile.links.linkedin} label="LinkedIn" icon={LinkedinIcon} />
         <IconLink href={`mailto:${profile.links.email}`} label="Email" icon={Mail} external={false} />
         <IconLink href={profile.links.cv} label="Download CV" icon={Download} external={false} />
       </div>
