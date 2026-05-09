@@ -16,8 +16,28 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Krystof Oliva",
-  description: "Full-Stack Software Engineer based in Prague.",
+  metadataBase: new URL("https://krystofoliva.com"),
+  title: {
+    default: "Krystof Oliva — Full-Stack Software Engineer",
+    template: "%s · Krystof Oliva",
+  },
+  description:
+    "Full-Stack Software Engineer based in Prague. 2+ years shipping production web apps, internal tools, and AI integrations.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    url: "https://krystofoliva.com",
+    title: "Krystof Oliva — Full-Stack Software Engineer",
+    description:
+      "Full-Stack Software Engineer based in Prague. 2+ years shipping production web apps, internal tools, and AI integrations.",
+    siteName: "krystofoliva.com",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Krystof Oliva — Full-Stack Software Engineer",
+    description: "Full-Stack Software Engineer based in Prague.",
+  },
+  robots: { index: true, follow: true },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
