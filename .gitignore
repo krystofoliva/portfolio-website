@@ -42,3 +42,7 @@ next-env.d.ts
 
 # Brainstorm sessions
 .superpowers/
+
+# Agent harness artifacts
+AGENTS.md
+CLAUDE.md
